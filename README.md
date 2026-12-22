@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there! 👋 I'm adhithyanarayank
 
-<!--
-**adhithyanarayank/adhithyanarayank** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student specializing in Artificial Intelligence, Cloud Computing & DevOps.
 
-Here are some ideas to get you started:
+💻 Currently learning and working with:
+- Python
+- JavaScript
+- HTML & CSS
+- MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My Projects
+
+### 1. TraceBack
+An AI-powered Lost and Found Management System built using Python, Flask and MySQL.
+
+### 2. Travel Website
+An interactive and responsive travel website built using HTML, CSS and JavaScript.
+
+## 🎯 Interests
+- Web Development
+- Artificial Intelligence
+- Cloud Computing
+- DevOps
+
+## 📫 Connect With Me
+GitHub: [My GitHub Profile](https://github.com/)
+
+Thanks for visiting my profile! 😊
